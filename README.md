@@ -46,6 +46,7 @@ Distância total: 27 unidades.
 As distâncias são abstratas e representam os deslocamentos no mapa simulado, não quilômetros reais.
 
  Visualização das rotas
+ ![Mapa das rotas](mapa_rotas_entregas.png)
 
 O projeto apresenta um mapa esquemático em grade para representar os pontos e caminhos utilizados na simulação.
 
