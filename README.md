@@ -51,7 +51,7 @@ O projeto apresenta um mapa esquemático em grade para representar os pontos e c
 
  Arquivos do projeto
 
-Rota_Inteligente_Sabor_Express.ipynb` — notebook com o código Python.
+Rota_Inteligente_Colab.ipynb` — notebook com o código Python.
 resultados_rota_inteligente.csv` — tabela com os resultados.
 Documentacao_Rota_Inteligente.pdf` — documentação do projeto.
 mapa_rotas_entregas.png` — imagem do mapa das rotas.
