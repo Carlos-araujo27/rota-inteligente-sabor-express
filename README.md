@@ -44,6 +44,7 @@ A simulação foi realizada com oito pedidos distribuídos em dois grupos.
 Distância total: 27 unidades.
 
 As distâncias são abstratas e representam os deslocamentos no mapa simulado, não quilômetros reais.
+![Gráfico de distâncias](grafico_distancias.png)
 
  Visualização das rotas
  ![Mapa das rotas](mapa_rotas_entregas.png)
